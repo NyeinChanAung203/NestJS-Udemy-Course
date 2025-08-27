@@ -1,0 +1,26 @@
+
+### Create report
+POST http://localhost:3000/reports
+Content-Type: application/json
+
+{
+  "price": 800,
+  "make":"toyota",
+  "year":1985,
+  "mileage": 20000,
+  "lng": 45,
+  "lat": 45,
+  "model":"corolla"
+}
+
+### Approved a report
+PATCH http://localhost:3000/reports/6
+Content-Type: application/json
+
+{
+  "approved": true
+}
+
+
+### Get estimate or existing vehicle
+GET http://localhost:3000/reports?make=toyota&model=corolla&lng=0&lat=0&mileage=10000&year=1980

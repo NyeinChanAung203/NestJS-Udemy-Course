@@ -1,0 +1,44 @@
+### Create a new user/ signup
+POST http://localhost:3000/auth/signup
+content-type: application/json
+
+{
+  "email": "chanchan@gmail.com",
+  "password": "123123123"
+}
+
+### sign in
+POST http://localhost:3000/auth/signin
+content-type: application/json
+
+{
+  "email": "chanchan@gmail.com",
+  "password": "123123123"
+}
+
+### Find a particulat user
+GET http://localhost:3000/auth/1
+
+
+### Find all user by email
+GET http://localhost:3000/auth?email=aung@gmail.com
+
+
+
+### Delete user
+DELETE  http://localhost:3000/auth/2
+
+
+### Update user
+PATCH  http://localhost:3000/auth/1
+content-type: application/json
+
+{
+  "password": "test1234"
+}
+
+### Who am I
+GET http://localhost:3000/auth/whoami
+
+### signout
+POST http://localhost:3000/auth/signout
